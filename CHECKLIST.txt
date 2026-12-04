@@ -1,0 +1,10 @@
+CHECKLIST DO TRABALHO — UPskill Academy
+[ ] Substituir [SEU NOME] pelo nome do aluno em todas as páginas e no README.
+[ ] Abrir e testar os cinco arquivos HTML.
+[ ] Confirmar se as dez imagens aparecem.
+[ ] Conferir links internos, externos e âncoras.
+[ ] Testar em tela de computador e celular.
+[ ] Publicar em repositório público próprio no GitHub Pages.
+[ ] Substituir o link do GitHub Pages no README.
+[ ] Fazer pelo menos uma revisão/adaptação própria e descrevê-la no README.
+[ ] Conferir se o tema principal está ativo (estilos.css).
